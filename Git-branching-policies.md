@@ -1,5 +1,3 @@
-# Git branching policies
-
 _How we handle branches in this project_
 
 ## master
